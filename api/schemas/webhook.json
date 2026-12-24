@@ -55,6 +55,10 @@
                 "format": "uri"
             }
         },
+        "allow_overlaps": {
+            "description": "Limit Track and Track Event webhook events to Tracks that have `allow_overlaps` set to the specified value.",
+            "type": "boolean"
+        },
         "editable_events": {
             "description": "Limit Track and Track Event webhook events to Tracks that have `editable_events` set to the specified value.",
             "type": "boolean"

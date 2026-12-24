@@ -1040,6 +1040,11 @@ paths:
             If left out then no filtering on tag presence is performed.
           schema:
             type: boolean
+        - name: allow_overlaps
+          in: query
+          description: Filter on Tracks that have `allow_overlaps` set to the specified value.
+          schema:
+            type: boolean
         - name: editable_events
           in: query
           description: Filter on Tracks that have `editable_events` set to the specified value.
